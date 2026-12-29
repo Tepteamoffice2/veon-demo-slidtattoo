@@ -1,0 +1,28 @@
+/* Hallmark · shape: portfolio-led booking page · genre: editorial · theme: custom · job: book · idea: "Every tattoo starts as a violet stencil and becomes a mark on skin" · vibe: "stencil paper, poster type, real skin"
+ * paper: #EEF0F6 · accent: #FF5A24 · display: Sofia Sans Extra Condensed · body: Golos Text · hero: poster headline beside a stencil that turns into the finished tattoo · nav: single line with lettering mark, thumb bar on phones · footer: dark contact block with the towers mark · imagery: client photos · signature: drag from stencil to skin
+ * axes: cool-light/condensed-grotesque/orange · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S5 R4 V5 · weakest: E, service rows given one photo each on open */
+/* Hallmark · waive 83 · works section holds 18 client photographs that visitors filter and open · a tattoo studio is chosen by its works */
+/* Hallmark · waive 38iii · the concept names violet as the stencil colour, used once, in the hero head · the coloured words are the stencil half of the signature */
+:root {
+  --color-bg: #EEF0F6;
+  --color-text: #15121F;
+  --color-accent: #FF5A24;
+  --color-line: #3E26BE;
+  --color-white: #FBFBFE;
+  --color-accent-ink: #15121F;
+  --color-shade: #15121FF0;
+  --color-dark-rule: #3A3550;
+  --color-muted: #55516A;
+  --color-rule: #C6C8D8;
+  --color-dark-muted: #B9B6CC;
+  --font-display: "Sofia Sans Extra Condensed Variable", "Sofia Sans Extra Condensed", "Arial Narrow", sans-serif;
+  --font-body: "Golos Text Variable", "Golos Text", system-ui, sans-serif;
+  --radius: 0px;
+  --ease-out: cubic-bezier(.2, .7, .2, 1);
+  --dur: 500ms;
+  --space: clamp(1rem, 0.4rem + 2.4vw, 3rem);
+  --gap-section: clamp(5rem, 3rem + 7vw, 10rem);
+  --container: 1440px;
+  --header-h: 72px;
+}
